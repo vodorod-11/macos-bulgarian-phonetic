@@ -3,26 +3,26 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleIdentifier</key>
-	<string>local.keyboardlayout.bulgarianphoneticwindows</string>
+	<string>local.keyboardlayout.bulgarianphonetic</string>
 	<key>CFBundleName</key>
-	<string>Bulgarian Phonetic Windows</string>
+	<string>Bulgarian Phonetic</string>
 	<key>CFBundleVersion</key>
 	<string>1.0</string>
-	<key>KLInfo_Bulgarian Phonetic Windows</key>
+	<key>KLInfo_Bulgarian Phonetic</key>
 	<dict>
 		<key>TICapsLockLanguageSwitchCapable</key>
 		<true/>
 		<key>TISInputSourceID</key>
-		<string>local.keyboardlayout.bulgarianphoneticwindows.bulgarianphoneticwindows</string>
+		<string>local.keyboardlayout.bulgarianphonetic.bulgarianphonetic</string>
 		<key>TISIntendedLanguage</key>
 		<string>bg</string>
 	</dict>
-	<key>KLInfo_Bulgarian Phonetic Windows ISO</key>
+	<key>KLInfo_Bulgarian Phonetic ISO</key>
 	<dict>
 		<key>TICapsLockLanguageSwitchCapable</key>
 		<true/>
 		<key>TISInputSourceID</key>
-		<string>local.keyboardlayout.bulgarianphoneticwindows.bulgarianphoneticwindowsiso</string>
+		<string>local.keyboardlayout.bulgarianphonetic.bulgarianphoneticiso</string>
 		<key>TISIntendedLanguage</key>
 		<string>bg</string>
 	</dict>

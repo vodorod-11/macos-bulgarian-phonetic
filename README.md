@@ -12,8 +12,8 @@ The bundle contains two layouts:
 
 | Layout | Use it if |
 |---|---|
-| **Bulgarian Phonetic Windows** | There is no extra key between left Shift and Z (ANSI, US-style) |
-| **Bulgarian Phonetic Windows ISO** | There is an extra key between left Shift and Z (ISO, most European keyboards) |
+| **Bulgarian Phonetic** | There is no extra key between left Shift and Z (ANSI, US-style) |
+| **Bulgarian Phonetic ISO** | There is an extra key between left Shift and Z (ISO, most European keyboards) |
 
 If the key left of `1` types `ѝ` instead of `ю`, switch to the other version.
 
@@ -21,7 +21,7 @@ If the key left of `1` types `ѝ` instead of `ю`, switch to the other version.
 
 1. Click **Code → Download ZIP** and unzip it.
 2. In Finder, press **Cmd+Shift+G** and go to `~/Library/Keyboard Layouts`. Create the folder if it does not exist.
-3. Copy `Bulgarian Phonetic Windows.bundle` into it.
+3. Copy `Bulgarian Phonetic.bundle` into it.
 4. Log out and back in.
 5. Open **System Settings → Keyboard → Input Sources → Edit → +**, look under **Bulgarian** or **Others**, and add your version.
 
