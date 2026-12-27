@@ -1,4 +1,4 @@
-# Bulgarian (Phonetic) from Windows, for macOS
+# Bulgarian (Phonetic) for macOS
 
 The Windows **Bulgarian (Phonetic)** keyboard layout, ЧШЕРТЪ, as a macOS input source. Letters, punctuation and Caps Lock behave as they do on Windows, including `„ “`, `№`, `€`, `§`, `–` and `ѝ`.
 
