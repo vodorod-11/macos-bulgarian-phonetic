@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>local.keyboardlayout.bulgarianphoneticwindows</string>
+	<key>CFBundleName</key>
+	<string>Bulgarian Phonetic Windows</string>
+	<key>CFBundleVersion</key>
+	<string>1.0</string>
+	<key>KLInfo_Bulgarian Phonetic Windows</key>
+	<dict>
+		<key>TICapsLockLanguageSwitchCapable</key>
+		<true/>
+		<key>TISInputSourceID</key>
+		<string>local.keyboardlayout.bulgarianphoneticwindows.bulgarianphoneticwindows</string>
+		<key>TISIntendedLanguage</key>
+		<string>bg</string>
+	</dict>
+	<key>KLInfo_Bulgarian Phonetic Windows ISO</key>
+	<dict>
+		<key>TICapsLockLanguageSwitchCapable</key>
+		<true/>
+		<key>TISInputSourceID</key>
+		<string>local.keyboardlayout.bulgarianphoneticwindows.bulgarianphoneticwindowsiso</string>
+		<key>TISIntendedLanguage</key>
+		<string>bg</string>
+	</dict>
+</dict>
+</plist>
